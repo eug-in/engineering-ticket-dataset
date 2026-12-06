@@ -1,0 +1,9 @@
+{
+  "name": "Engineering Ticket Dataset",
+  "short_name": "Tickets",
+  "icons": [],
+  "theme_color": "#7157ff",
+  "background_color": "#0b0d13",
+  "display": "standalone",
+  "start_url": "/"
+}
